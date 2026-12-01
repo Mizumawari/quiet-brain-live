@@ -1,0 +1,80 @@
+{
+  "episode": "ep10",
+  "no": "Ep10",
+  "title": "What Quiet Is, When Nothing Is Added",
+  "titleJa": "何も足さないときの、静かさ",
+  "status": "pre-publication draft",
+  "sourceRefs": {
+    "src": "SRC_002 第9節・第10節 (台本原型: post-012) ＋ Series 1 全体の統合。第9節は節単位の対応を検証ゲートで原典照合",
+    "conceptIds": [],
+    "conceptIdsNote": "未割当（concept-atlas 照合待ち）",
+    "traditionCard": null,
+    "traditionCardNote": "使用しない（Season 3 で扱う）",
+    "paper": null,
+    "paperNote": "個別論文は未選定。本回は科学側の地図を出さない。振り返りで使う5層モデルは原典でも医学的分類ではなく観察整理のモデル"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "name": "導入 — タイトルと今日の問い",
+      "purpose": "Season 1 最終回であること、今日の問い、今日の約束（新しい方法・技法は足さない）を示し、前回（Ep9）の観察課題の一言を拾う。開始直後の数秒は安全通知を出す。",
+      "timeRange": "0-01",
+      "layout": "全画面タイトル。中央にエピソード題（日本語・英題を2段）、その下に今日の問い1行（タイトルより一段大きく）。話者小窓は右下に小さく（顔出し未決のため非表示も可）。下部テロップ帯は全シーン共通の位置に固定。",
+      "lowerThird": {
+        "text": "今日の問い：何も足さなかったのに静かだった1時間に、何が残り、何がなかったか",
+        "source": "brief.md 今日の問い"
+      },
+      "slideSource": "slides.md #1-3"
+    },
+    {
+      "id": "main",
+      "name": "本文 — スライド＋話者",
+      "purpose": "現象フック、空白ではなく読みやすさ、増幅の止まった5つの層（断りつき）、2つの偽の静かさ（毛布・息止め）を進める。",
+      "timeRange": "01-35",
+      "layout": "スライド大画面（左約75%）＋話者小窓（右上約25%）。下部テロップ帯に出典・ラベルを常時表示。5層の表のスライドでは右下に断り表示を固定。",
+      "lowerThird": {
+        "text": "Ep10｜SRC_002 第9・10節＋Series 1 統合｜台本原型 post-012｜新しい方法・技法は足しません",
+        "source": "brief.md 核の SRC / 本回の約束。概念IDは照合後に追記（現時点では表示しない）"
+      },
+      "slideSource": "slides.md #4-11"
+    },
+    {
+      "id": "contrast",
+      "name": "対照 — 原典の記述と、みずまわりの読み",
+      "purpose": "原典 SRC_002 第9・10節と Series 1 で原典から置いた区別（左）と、層ごとの増幅なし・偽物の見分けという読み（右）を分けて並べる。続けて main に戻し、気づくことは記帳を直すためだったこと、読みが変わる条件、『ではない』5つを示す。",
+      "timeRange": "35-50",
+      "layout": "左右2カラム。左＝【原典】SRC_002 第9・10節・Series 1 の区別（生成り地）、右＝【読み・仮説】みずまわり（白地）。中央に細い深緑の区切り線。列頭ラベルは常時表示、両列は同時に出す。話者小窓は下中央に小さく。後半は main レイアウトに戻す。",
+      "lowerThird": {
+        "text": "左：原典の記述（要約）／右：みずまわりの読み（仮説）／科学側の地図は本回なし",
+        "source": "handout.md 完全版 §2 / 伝統カードは使用しない"
+      },
+      "slideSource": "slides.md #12-14"
+    },
+    {
+      "id": "qa",
+      "name": "Q&A — 質問を大きく",
+      "purpose": "視聴者の質問を1問ずつ読み上げて答える。方法を求める質問には記帳の区別に返す。長引く不眠などの医療相談には踏み込まず、範囲外と明示して医療の専門家の領域へ返す。",
+      "timeRange": "53-58",
+      "layout": "スライドなし。背景は生成り一色。質問テキストを画面中央に大きく最大2行、質問者名は下にグレー小1行。話者小窓を右に中サイズ。",
+      "lowerThird": {
+        "text": "この番組は診断・治療・医療の助言ではありません",
+        "source": "brief.md 本回で言わないこと"
+      },
+      "slideSource": "slides.md #16（プレースホルダのみ、Q&A 中はスライド表示なし）"
+    },
+    {
+      "id": "outro",
+      "name": "幕間・締め — 最後の物差しと Season 1 の締め",
+      "purpose": "最後の物差し（新しい課題は足さない。思い当たる静かな時間があれば『何が起きていなかったか』を5つの欄に）を渡し、Season 1 を締めて Season 2 へ渡す。",
+      "timeRange": "50-53, 58-60",
+      "layout": "前半: 上半分に最後の物差し（『新しい課題は足さない』を1行目に）。後半: Season 1 の締めの一文と、下半分に次シーズン名『Season 2 — The Body Keeps the Loop』＋開始予定日。背景は低彩度の静止画（Technodelic Lab を薄く流す選択肢あり、教材の邪魔をしない範囲。静止画の代替シーンを必ず用意）。終了後、黒味に落ちるまで Calm-Stop と安全通知の短縮1行を残す。",
+      "lowerThird": {
+        "text": "Season 1 — The Quiet Brain 完｜次: Season 2 The Body Keeps the Loop",
+        "source": "data/episodes.json season2 / docs/DESIGN.md §5"
+      },
+      "slideSource": "slides.md #15, #16"
+    }
+  ],
+  "safetyNotice": "materials/safety-and-calm-stop.md の冒頭台詞を intro で表示し、読み上げる",
+  "calmStop": "全シーンで画面右下に常時表示する。幕間中も安全通知の短縮1行と Calm-Stop は消さない。幕間には静止画1枚の代替シーンを用意する"
+}

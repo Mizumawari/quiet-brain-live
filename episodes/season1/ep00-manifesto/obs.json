@@ -74,5 +74,7 @@
       },
       "slideSource": "slides.md #14, #16"
     }
-  ]
+  ],
+  "safetyNotice": "materials/safety-and-calm-stop.md の冒頭台詞を intro で表示し、読み上げる",
+  "calmStop": "全シーンで画面右下に常時表示する。幕間中も安全通知の短縮1行と Calm-Stop は消さない。幕間には静止画1枚の代替シーンを用意する"
 }

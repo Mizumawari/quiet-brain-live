@@ -120,6 +120,8 @@ episodes/
 | Ep9 | Why Your Phone Leaves You Tired | 有料 | スマホ疲れ = 目・首・注意・確認行動 |
 | Ep10 | What Quiet Is, When Nothing Is Added | 有料・統合 | Series 1 統合回 (SRC_002 第9・10節) |
 
+進捗 (2026-12-01): Season 1 全11回分の教材パック作成済み。補助資料は materials/（進行ガイド・安全台詞・画面の読み方・Q&Aバンク・ワークシート・喋り出し集）。SRC・概念ID の原典照合は各 brief の検証ゲートに残件として明記。
+
 入口単発（Season 1 と並行で差し込み可）:
 Your Jaw Is Clenched Right Now — 身体への入口、検索需要のある悩みの言葉で入る。
 
@@ -181,6 +183,8 @@ Your Jaw Is Clenched Right Now — 身体への入口、検索需要のある悩
 │   └── episodes.json   # エピソード台帳（状態管理の正）
 ├── docs/
 │   └── DESIGN.md       # 本設計書（正本）
+├── materials/          # 喋るための材料 兼 補助資料（進行ガイド/安全/読み方/Q&A/ワークシート/喋り出し集）
+├── materials.html      # 資料室ページ
 ├── episodes/           # 教材パック（順次追加）
 └── templates/          # 教材パックの雛形
 ```
@@ -205,7 +209,7 @@ Your Jaw Is Clenched Right Now — 身体への入口、検索需要のある悩
 | 0–05 | intro → main |
 | 05–35 | main |
 | 35–50 | contrast |
-| 50–60 | qa → outro |
+| 50–60 | outro → qa → outro |
 
 ### 幕間に Technodelic Lab を使う場合
 - 本編スライドの白以下の輝度、動きは音楽より遅く、事前にレンダリングした短いループを使う。
