@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>設計書 — Quiet Brain Live</title>
+<meta name="description" content="Quiet Brain Live の制作者向け設計書（閲覧用）。正本は docs/DESIGN.md。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2242%22 fill=%22%23315c4d%22/></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="./">Quiet Brain Live</a>
+    <nav><a href="./">トップ</a><a href="episodes.html">エピソード</a></nav>
+  </header>
+  <div class="hero">
+    <span class="badge">制作者向け設計書（閲覧用）— Design v1, 2026-12-01 / 正本は docs/DESIGN.md</span>
+    <h1>設計書</h1>
+    <p class="lead">このページは閲覧用です。文言の正は repo 内 <code>docs/DESIGN.md</code>。食い違ったら DESIGN.md が勝ちます。</p>
+  </div>
+
+  <section><h2>0. 一文で</h2><div class="card"><p class="core">notebook-workspace の約12年・約500件の一人称記録を正として、Substack 連載 <em>The Quiet Brain</em> を背骨に再編したライブ配信用教材。完成した記事を読むのではなく、現象を一緒に観察する過程を見せる。原典は今後も無料のまま、本 repo は参照・台本・スライド・配布資料の置き場。</p></div></section>
+
+  <section><h2>1. アーキテクチャ（3層）</h2>
+    <div class="grid">
+      <div class="card"><h3 style="margin-top:0">A. ソース層</h3><p class="core">既存 repo・読み取り専用。notebook-workspace + concept-atlas（89概念）+ tradition-research（カード57枚）。一次資料は聖域、本文はコピーしない。</p></div>
+      <div class="card"><h3 style="margin-top:0">B. エピソード層</h3><p class="core">本 repo が教材本体。1回 = 1フォルダに brief / script / slides / handout / obs.json / thumbnail / chapters を完結させる。</p></div>
+      <div class="card"><h3 style="margin-top:0">C. 表現層</h3><p class="core">GitHub Pages（本サイト）+ YouTube Live。サーバ不要、push で反映。英語版は同台本から Substack / 英語チャンネルへ転用。</p></div>
+    </div>
+  </section>
+
+  <section><h2>2. 教材パック仕様</h2><div class="card"><table>
+    <tr><th>brief.md</th><td>核の SRC番号、概念ID、伝統カードID、無料/有料区分</td></tr>
+    <tr><th>script.md</th><td>60分台本（話す順、引用位置、画面切り替え指示）</td></tr>
+    <tr><th>slides.md</th><td>16:9 スライド原稿</td></tr>
+    <tr><th>handout.md</th><td>配布資料。完全版は Substack 有料添付が正</td></tr>
+    <tr><th>obs.json</th><td>OBS シーン定義（導入/本文/対照/Q&amp;A/幕間）</td></tr>
+    <tr><th>thumbnail.md</th><td>サムネ文案 + 画像指示</td></tr>
+    <tr><th>chapters.md</th><td>アーカイブ用チャプター + 切り抜き候補</td></tr>
+  </table></div></section>
+
+  <section><h2>3. 制作フロー</h2><div class="card"><p class="core">Muse が週次で次回分の教材パック一式を生成（概念ID・出典は実在照合を通してから）→ みずまわりが週1回バッチ確認 → ライブ実施（公開操作は本人）→ アーカイブから chapters / 切り抜き / 転載原稿を起こす → Pages は公開部分を push して更新。</p></div></section>
+
+  <section><h2>4. 検証ゲート</h2><div class="card"><p class="core">SRC番号・概念ID・カードID の実在照合 / 引用と要約の混同がないか / 2層分離が崩れていないか / 断定・治療効果の煽りがないか / public repo への個人データ・内部数値の混入がないか / スライドがモバイルで読めるか。</p></div></section>
+
+  <section><h2>5. 未決事項</h2><div class="card"><p class="core">Pages の有効化と公開URL確認 / 配信曜日・頻度 / 顔出しの有無と OBS 最終形 / 英語ライブをやるか録画転用に留めるか / Season 1 開始日と Ep0 の扱い（初回ライブか録画か）。</p></div></section>
+
+  <footer>全文は <a href="https://github.com/Mizumawari/quiet-brain-live/blob/main/docs/DESIGN.md">docs/DESIGN.md</a> を参照。</footer>
+</div>
+</body>
+</html>

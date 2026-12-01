@@ -1,0 +1,78 @@
+{
+  "episode": "ep00",
+  "no": "Ep0",
+  "title": "Why I Spent Twelve Years Writing Down What My Own Mind Does",
+  "titleJa": "12年、自分の頭の中を書き続けてきた理由",
+  "status": "pre-publication draft",
+  "sourceRefs": {
+    "src": "特定SRC番号は未割当 (台本原型: post-000)",
+    "conceptIds": [],
+    "conceptIdsNote": "未割当（concept-atlas 照合待ち）",
+    "traditionCard": null,
+    "traditionCardNote": "使用しない",
+    "paper": null,
+    "paperNote": "個別論文は未選定。科学側は地図の名前の一般的な位置づけのみ"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "name": "導入 — タイトルと今日の問い",
+      "purpose": "第0回であることと、今日の問いを1行で示す。内容に入る前に『何で、何ではないか』を置く回だと伝える。",
+      "timeRange": "0-01",
+      "layout": "全画面タイトル。中央にエピソード題（日本語・英題を2段）、その下に今日の問い1行。話者小窓は右下に小さく（顔出し未決のため非表示も可）。",
+      "lowerThird": {
+        "text": "今日の問い：12年分の記録は、何の証拠になり、何の証拠にならないか",
+        "source": "brief.md 今日の問い"
+      },
+      "slideSource": "slides.md #1-2"
+    },
+    {
+      "id": "main",
+      "name": "本文 — スライド＋話者",
+      "purpose": "現象フック、自分の言葉で掴む区間、4つの主張の読み解きを進める。",
+      "timeRange": "01-35",
+      "layout": "スライド大画面（左約75%）＋話者小窓（右上約25%）。下部テロップ帯に出典・ラベルを常時表示。",
+      "lowerThird": {
+        "text": "Ep0｜台本原型 post-000｜SRC 未割当｜【読み・仮説】n=1 の長期記録より",
+        "source": "brief.md 核の SRC / 2層の置き方。概念IDは照合後に追記（現時点では表示しない）"
+      },
+      "slideSource": "slides.md #3-10"
+    },
+    {
+      "id": "contrast",
+      "name": "対照 — 2層分離",
+      "purpose": "科学側の地図（一般的な位置づけ）とみずまわりの読み（仮説）を左右に分けて並べ、混ぜない。番組が『ではない』4つもここで示す。",
+      "timeRange": "35-50",
+      "layout": "左右2カラム。左＝【地図】科学側の呼び名（DMN・網様体賦活系・予測処理・持続的非記号的体験）、右＝【読み・仮説】記録からの読み。中央に細い区切り線。話者小窓は下中央に小さく。",
+      "lowerThird": {
+        "text": "左：科学側の一般的な位置づけ（個別論文は未選定）／右：みずまわりの読み（仮説）",
+        "source": "handout.md 完全版 §2 / 伝統カードは使用しない"
+      },
+      "slideSource": "slides.md #11-13"
+    },
+    {
+      "id": "qa",
+      "name": "Q&A — 質問を大きく",
+      "purpose": "視聴者の質問を読み上げて答える。医療相談には踏み込まず専門家へ返す。",
+      "timeRange": "53-59",
+      "layout": "スライドなし。質問テキストを画面中央に大きく表示、話者小窓を右に中サイズ。",
+      "lowerThird": {
+        "text": "この番組は治療・医療の助言ではありません",
+        "source": "brief.md 本回で言わないこと"
+      },
+      "slideSource": "slides.md #15（プレースホルダのみ、スライド表示なし）"
+    },
+    {
+      "id": "outro",
+      "name": "幕間・締め — 観察課題と次回予告",
+      "purpose": "今週の物差し（実況 0/1/2 を1日3回）を渡して閉じ、Ep1 を予告する。",
+      "timeRange": "50-53, 59-60",
+      "layout": "観察課題を大きく中央に3行、下部に次回タイトル。背景は低彩度の静止画（Technodelic Lab を薄く流す選択肢あり、教材の邪魔をしない範囲）。",
+      "lowerThird": {
+        "text": "次回 Ep1｜何も悪くないのに、脳が休めない",
+        "source": "data/episodes.json ep01.titleJa"
+      },
+      "slideSource": "slides.md #14, #16"
+    }
+  ]
+}
