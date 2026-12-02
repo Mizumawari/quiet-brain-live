@@ -6,8 +6,14 @@
   "status": "pre-publication draft",
   "sourceRefs": {
     "src": "SRC_249 ＋ 統合ノート「身体の緩みと生活運用モデル」（いずれも参照表記のみ。台本原型: post-006、補助: post-003）",
-    "conceptIds": [],
-    "conceptIdsNote": "未割当（concept-atlas 照合待ち）",
+    "conceptIds": [
+      1,
+      2,
+      3,
+      0,
+      56
+    ],
+    "conceptIdsNote": "1 緊張・力み / 2 脱力・緩める / 3 呼吸 / 0 身体感覚 / 56 常駐と即応（2026-12-02 照合済み）",
     "traditionCard": null,
     "traditionCardNote": "使用しない",
     "paper": null,

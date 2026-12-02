@@ -6,8 +6,13 @@
   "status": "pre-publication draft",
   "sourceRefs": {
     "src": "SRC_002 第5節・第4節・第3節C (台本原型: post-009)",
-    "conceptIds": [],
-    "conceptIdsNote": "未割当（concept-atlas 照合待ち）",
+    "conceptIds": [
+      85,
+      59,
+      60,
+      51
+    ],
+    "conceptIdsNote": "85 しんどさ・遮蔽 / 59 感情・情動 / 60 欲求・快不快 / 51 明晰・クリア（2026-12-02 照合済み）",
     "traditionCard": null,
     "traditionCardNote": "使用しない（Season 3 で扱う）",
     "paper": null,

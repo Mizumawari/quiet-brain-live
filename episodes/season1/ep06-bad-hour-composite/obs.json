@@ -6,8 +6,14 @@
   "status": "pre-publication draft",
   "sourceRefs": {
     "src": "SRC_002 第1節・第3節・第4節・第5節・第6節 (台本原型: post-008)",
-    "conceptIds": [],
-    "conceptIdsNote": "未割当（concept-atlas 照合待ち）",
+    "conceptIds": [
+      85,
+      43,
+      46,
+      36,
+      0
+    ],
+    "conceptIdsNote": "85 しんどさ・遮蔽 / 43 物語化・意味づけ / 46 自己物語・自己感 / 36 ノイズ / 0 身体感覚（2026-12-02 照合済み）",
     "traditionCard": null,
     "traditionCardNote": "使用しない（Season 3 で扱う）",
     "paper": null,

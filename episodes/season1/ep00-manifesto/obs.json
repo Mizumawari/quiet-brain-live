@@ -6,8 +6,13 @@
   "status": "pre-publication draft",
   "sourceRefs": {
     "src": "特定SRC番号は未割当 (台本原型: post-000)",
-    "conceptIds": [],
-    "conceptIdsNote": "未割当（concept-atlas 照合待ち）",
+    "conceptIds": [
+      35,
+      46,
+      44,
+      55
+    ],
+    "conceptIdsNote": "35 反芻・自己参照ループ / 46 自己物語・自己感 / 44 PNSE / 55 観察・観照（2026-12-02 照合済み）",
     "traditionCard": null,
     "traditionCardNote": "使用しない",
     "paper": null,

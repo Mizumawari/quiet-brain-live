@@ -6,8 +6,14 @@
   "status": "pre-publication draft",
   "sourceRefs": {
     "src": "SRC_002 第9節（重要なキーワード）・第10節「最後に」（統合部） (台本原型: post-012) ＋ Series 1 全体の統合。2026-12-01 原典照合済み",
-    "conceptIds": [],
-    "conceptIdsNote": "未割当（concept-atlas 照合待ち）",
+    "conceptIds": [
+      49,
+      54,
+      83,
+      35,
+      85
+    ],
+    "conceptIdsNote": "49 静寂・基底状態 / 54 何もしない / 83 非操作・置く / 35 反芻・自己参照ループ / 85 しんどさ・遮蔽（2026-12-02 照合済み）",
     "traditionCard": null,
     "traditionCardNote": "使用しない（Season 3 で扱う）",
     "paper": null,

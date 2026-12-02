@@ -6,8 +6,14 @@
   "status": "pre-publication draft",
   "sourceRefs": {
     "src": "SRC_002 第0回「心を整えようとしないメンタルヘルス」（参照表記のみ。補助: SRC_004 冒頭。台本原型: post-007）",
-    "conceptIds": [],
-    "conceptIdsNote": "未割当（concept-atlas 照合待ち）",
+    "conceptIds": [
+      35,
+      83,
+      82,
+      46,
+      55
+    ],
+    "conceptIdsNote": "35 反芻・自己参照ループ / 83 非操作・置く / 82 評価・自己評価 / 46 自己物語・自己感 / 55 観察・観照（2026-12-02 照合済み）",
     "traditionCard": null,
     "traditionCardNote": "使用しない",
     "paper": null,

@@ -6,8 +6,14 @@
   "status": "pre-publication draft",
   "sourceRefs": {
     "src": "SRC_002 第8節テーマ「スマホ疲れは情報だけの問題ではない」 (台本原型: post-011)。継承: レイヤー模型（脳スッキリ層／身体体感層／思考ライン層）と Ep8 の「休息＝条件の差し引き」",
-    "conceptIds": [],
-    "conceptIdsNote": "未割当（concept-atlas 照合待ち）",
+    "conceptIds": [
+      38,
+      5,
+      21,
+      1,
+      60
+    ],
+    "conceptIdsNote": "38 注意・集中 / 5 姿勢・重心 / 21 頸椎・脊柱 / 1 緊張・力み / 60 欲求・快不快（2026-12-02 照合済み）",
     "traditionCard": null,
     "traditionCardNote": "使用しない（Season 3 で扱う）",
     "paper": null,

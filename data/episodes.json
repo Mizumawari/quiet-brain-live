@@ -1,1 +1,339 @@
-{"series":[{"description":"なぜ何も問題がないのに脳が休めないのか。自己言及のループと、その配置の変化を一人称の記録から辿る全11回。","episodes":[{"access":"free","core":"マニフェスト。記録の出自（約12年・約500件）と、言わないこと（治療でも悟りの指南でもない）を先に置く。","id":"ep00","no":"Ep0","status":"source_ready","title":"Why I Spent Twelve Years Writing Down What My Own Mind Does","titleJa":"12年、自分の頭の中を書き続けてきた理由"},{"access":"free","core":"休めなさの正体は過労ではなく過剰な自己言及。頭の中の実況が止まらない構造。","id":"ep01","no":"Ep1","status":"source_ready","title":"Why Your Brain Can't Rest — Even When Nothing Is Wrong","titleJa":"何も悪くないのに、脳が休めない"},{"access":"free","core":"静かさは空白ではなく配置。思考は起きるが、引っかからなくなる。","id":"ep02","no":"Ep2","status":"source_ready","title":"What Quiet Actually Is — It Isn't Silence","titleJa":"静かさとは何か — 無音ではない"},{"access":"free","core":"地図を知ることと領土が並び替わることは別。ループは自分の診断を語れる。","id":"ep03","no":"Ep3","status":"source_ready","title":"Knowing Doesn't Quiet the Mind","titleJa":"知っても、頭は静かにならない"},{"access":"paid","core":"顎・肩・呼吸。配置が変わるとき、頭より先に身体が変わっていた。","id":"ep04","no":"Ep4","status":"source_ready","title":"The Body Keeps the Loop","titleJa":"ループは身体に住んでいる"},{"access":"paid","core":"整えようとする監視そのものがループの一形態になる。核: SRC_002。","id":"ep05","no":"Ep5","status":"source_ready","title":"Trying to Fix the Mind Is the Loop","titleJa":"心を整えようとすることが、ループを回す"},{"access":"paid","core":"主観は5つの層の合成表示。縫い目が見えると、それを自分と間違えにくくなる。","id":"ep06","no":"Ep6","status":"source_ready","title":"A Bad Hour Is a Composite, Not a Verdict","titleJa":"悪い1時間は、判決ではなく合成だ"},{"access":"paid","core":"消えたのではなく覆われただけ、という区別。上書きと透明度は違う。","id":"ep07","no":"Ep7","status":"source_ready","title":"A Good Feeling Can Swallow a Bad Reaction Whole","titleJa":"良い体感は、悪い反応を丸ごと飲み込む"},{"access":"paid","core":"休息は快楽を足すことではなく、反応が増え続ける条件が減ること。","id":"ep08","no":"Ep8","status":"source_ready","title":"Why Rest Doesn't Rest You","titleJa":"休んでも、休まらない理由"},{"access":"paid","core":"スマホ疲れは情報量だけの問題ではない。目・首・注意・確認行動・姿勢の固定。","id":"ep09","no":"Ep9","status":"published_article","title":"Why Your Phone Leaves You Tired (Even When Nothing On It Is Urgent)","titleJa":"急ぎでもないのに、スマホで疲れる理由"},{"access":"paid","core":"Series 1 統合回。条件がまとめて落ちたときに残るものを辿る。","id":"ep10","no":"Ep10","status":"draft_ready","title":"What Quiet Is, When Nothing Is Added","titleJa":"何も足さないときの、静かさ"}],"id":"season1","title":"Season 1 — The Quiet Brain","titleJa":"静かすぎる脳"},{"description":"顎・呼吸・胸骨の振動・姿勢・内受容感覚。ループの身体側の住所を1回ずつ辿る。8–10回予定、準備中。","episodes":[],"id":"season2","title":"Season 2 — The Body Keeps the Loop","titleJa":"身体が回路を持つ"},{"description":"伝統知見カード57枚から本命を1回1枚。伝統側の記述（出典つき）と本人の読みを分けて置く。準備中。","episodes":[],"id":"season3","title":"Season 3 — 伝統との対話","titleJa":"伝統との対話"}]}
+{
+  "series": [
+    {
+      "description": "なぜ何も問題がないのに脳が休めないのか。自己言及のループと、その配置の変化を一人称の記録から辿る全11回。",
+      "episodes": [
+        {
+          "access": "free",
+          "core": "マニフェスト。記録の出自（約12年・約500件）と、言わないこと（治療でも悟りの指南でもない）を先に置く。",
+          "id": "ep00",
+          "no": "Ep0",
+          "status": "source_ready",
+          "title": "Why I Spent Twelve Years Writing Down What My Own Mind Does",
+          "titleJa": "12年、自分の頭の中を書き続けてきた理由",
+          "concepts": [
+            {
+              "id": 35,
+              "label": "反芻・自己参照ループ"
+            },
+            {
+              "id": 46,
+              "label": "自己物語・自己感"
+            },
+            {
+              "id": 44,
+              "label": "PNSE"
+            },
+            {
+              "id": 55,
+              "label": "観察・観照"
+            }
+          ]
+        },
+        {
+          "access": "free",
+          "core": "休めなさの正体は過労ではなく過剰な自己言及。頭の中の実況が止まらない構造。",
+          "id": "ep01",
+          "no": "Ep1",
+          "status": "source_ready",
+          "title": "Why Your Brain Can't Rest — Even When Nothing Is Wrong",
+          "titleJa": "何も悪くないのに、脳が休めない",
+          "concepts": [
+            {
+              "id": 35,
+              "label": "反芻・自己参照ループ"
+            },
+            {
+              "id": 31,
+              "label": "DMN"
+            },
+            {
+              "id": 29,
+              "label": "疲労・回復"
+            }
+          ]
+        },
+        {
+          "access": "free",
+          "core": "静かさは空白ではなく配置。思考は起きるが、引っかからなくなる。",
+          "id": "ep02",
+          "no": "Ep2",
+          "status": "source_ready",
+          "title": "What Quiet Actually Is — It Isn't Silence",
+          "titleJa": "静かさとは何か — 無音ではない",
+          "concepts": [
+            {
+              "id": 49,
+              "label": "静寂・基底状態"
+            },
+            {
+              "id": 44,
+              "label": "PNSE"
+            },
+            {
+              "id": 36,
+              "label": "ノイズ"
+            },
+            {
+              "id": 51,
+              "label": "明晰・クリア"
+            },
+            {
+              "id": 63,
+              "label": "解離・離人感"
+            }
+          ]
+        },
+        {
+          "access": "free",
+          "core": "地図を知ることと領土が並び替わることは別。ループは自分の診断を語れる。",
+          "id": "ep03",
+          "no": "Ep3",
+          "status": "source_ready",
+          "title": "Knowing Doesn't Quiet the Mind",
+          "titleJa": "知っても、頭は静かにならない",
+          "concepts": [
+            {
+              "id": 35,
+              "label": "反芻・自己参照ループ"
+            },
+            {
+              "id": 43,
+              "label": "物語化・意味づけ"
+            },
+            {
+              "id": 38,
+              "label": "注意・集中"
+            }
+          ]
+        },
+        {
+          "access": "paid",
+          "core": "顎・肩・呼吸。配置が変わるとき、頭より先に身体が変わっていた。",
+          "id": "ep04",
+          "no": "Ep4",
+          "status": "source_ready",
+          "title": "The Body Keeps the Loop",
+          "titleJa": "ループは身体に住んでいる",
+          "concepts": [
+            {
+              "id": 1,
+              "label": "緊張・力み"
+            },
+            {
+              "id": 2,
+              "label": "脱力・緩める"
+            },
+            {
+              "id": 3,
+              "label": "呼吸"
+            },
+            {
+              "id": 0,
+              "label": "身体感覚"
+            },
+            {
+              "id": 56,
+              "label": "常駐と即応"
+            }
+          ]
+        },
+        {
+          "access": "paid",
+          "core": "整えようとする監視そのものがループの一形態になる。核: SRC_002。",
+          "id": "ep05",
+          "no": "Ep5",
+          "status": "source_ready",
+          "title": "Trying to Fix the Mind Is the Loop",
+          "titleJa": "心を整えようとすることが、ループを回す",
+          "concepts": [
+            {
+              "id": 35,
+              "label": "反芻・自己参照ループ"
+            },
+            {
+              "id": 83,
+              "label": "非操作・置く"
+            },
+            {
+              "id": 82,
+              "label": "評価・自己評価"
+            },
+            {
+              "id": 46,
+              "label": "自己物語・自己感"
+            },
+            {
+              "id": 55,
+              "label": "観察・観照"
+            }
+          ]
+        },
+        {
+          "access": "paid",
+          "core": "主観は5つの層の合成表示。縫い目が見えると、それを自分と間違えにくくなる。",
+          "id": "ep06",
+          "no": "Ep6",
+          "status": "source_ready",
+          "title": "A Bad Hour Is a Composite, Not a Verdict",
+          "titleJa": "悪い1時間は、判決ではなく合成だ",
+          "concepts": [
+            {
+              "id": 85,
+              "label": "しんどさ・遮蔽"
+            },
+            {
+              "id": 43,
+              "label": "物語化・意味づけ"
+            },
+            {
+              "id": 46,
+              "label": "自己物語・自己感"
+            },
+            {
+              "id": 36,
+              "label": "ノイズ"
+            },
+            {
+              "id": 0,
+              "label": "身体感覚"
+            }
+          ]
+        },
+        {
+          "access": "paid",
+          "core": "消えたのではなく覆われただけ、という区別。上書きと透明度は違う。",
+          "id": "ep07",
+          "no": "Ep7",
+          "status": "source_ready",
+          "title": "A Good Feeling Can Swallow a Bad Reaction Whole",
+          "titleJa": "良い体感は、悪い反応を丸ごと飲み込む",
+          "concepts": [
+            {
+              "id": 85,
+              "label": "しんどさ・遮蔽"
+            },
+            {
+              "id": 59,
+              "label": "感情・情動"
+            },
+            {
+              "id": 60,
+              "label": "欲求・快不快"
+            },
+            {
+              "id": 51,
+              "label": "明晰・クリア"
+            }
+          ]
+        },
+        {
+          "access": "paid",
+          "core": "休息は快楽を足すことではなく、反応が増え続ける条件が減ること。",
+          "id": "ep08",
+          "no": "Ep8",
+          "status": "source_ready",
+          "title": "Why Rest Doesn't Rest You",
+          "titleJa": "休んでも、休まらない理由",
+          "concepts": [
+            {
+              "id": 29,
+              "label": "疲労・回復"
+            },
+            {
+              "id": 35,
+              "label": "反芻・自己参照ループ"
+            },
+            {
+              "id": 85,
+              "label": "しんどさ・遮蔽"
+            },
+            {
+              "id": 23,
+              "label": "覚醒"
+            }
+          ]
+        },
+        {
+          "access": "paid",
+          "core": "スマホ疲れは情報量だけの問題ではない。目・首・注意・確認行動・姿勢の固定。",
+          "id": "ep09",
+          "no": "Ep9",
+          "status": "published_article",
+          "title": "Why Your Phone Leaves You Tired (Even When Nothing On It Is Urgent)",
+          "titleJa": "急ぎでもないのに、スマホで疲れる理由",
+          "concepts": [
+            {
+              "id": 38,
+              "label": "注意・集中"
+            },
+            {
+              "id": 5,
+              "label": "姿勢・重心"
+            },
+            {
+              "id": 21,
+              "label": "頸椎・脊柱"
+            },
+            {
+              "id": 1,
+              "label": "緊張・力み"
+            },
+            {
+              "id": 60,
+              "label": "欲求・快不快"
+            }
+          ]
+        },
+        {
+          "access": "paid",
+          "core": "Series 1 統合回。条件がまとめて落ちたときに残るものを辿る。",
+          "id": "ep10",
+          "no": "Ep10",
+          "status": "draft_ready",
+          "title": "What Quiet Is, When Nothing Is Added",
+          "titleJa": "何も足さないときの、静かさ",
+          "concepts": [
+            {
+              "id": 49,
+              "label": "静寂・基底状態"
+            },
+            {
+              "id": 54,
+              "label": "何もしない"
+            },
+            {
+              "id": 83,
+              "label": "非操作・置く"
+            },
+            {
+              "id": 35,
+              "label": "反芻・自己参照ループ"
+            },
+            {
+              "id": 85,
+              "label": "しんどさ・遮蔽"
+            }
+          ]
+        }
+      ],
+      "id": "season1",
+      "title": "Season 1 — The Quiet Brain",
+      "titleJa": "静かすぎる脳"
+    },
+    {
+      "description": "顎・呼吸・胸骨の振動・姿勢・内受容感覚。ループの身体側の住所を1回ずつ辿る。8–10回予定、準備中。",
+      "episodes": [],
+      "id": "season2",
+      "title": "Season 2 — The Body Keeps the Loop",
+      "titleJa": "身体が回路を持つ"
+    },
+    {
+      "description": "伝統知見カード57枚から本命を1回1枚。伝統側の記述（出典つき）と本人の読みを分けて置く。準備中。",
+      "episodes": [],
+      "id": "season3",
+      "title": "Season 3 — 伝統との対話",
+      "titleJa": "伝統との対話"
+    }
+  ]
+}

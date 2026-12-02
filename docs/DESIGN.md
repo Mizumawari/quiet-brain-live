@@ -120,7 +120,7 @@ episodes/
 | Ep9 | Why Your Phone Leaves You Tired | 有料 | スマホ疲れ = 目・首・注意・確認行動 |
 | Ep10 | What Quiet Is, When Nothing Is Added | 有料・統合 | Series 1 統合回 (SRC_002 第9・10節) |
 
-進捗 (2026-12-01): Season 1 全11回分の教材パック作成済み。補助資料は materials/（進行ガイド・安全台詞・画面の読み方・Q&Aバンク・ワークシート・喋り出し集）。SRC・概念ID の原典照合は各 brief の検証ゲートに残件として明記。
+進捗 (2026-12-01): Season 1 全11回分の教材パック作成済み。補助資料は materials/（進行ガイド・安全台詞・画面の読み方・Q&Aバンク・ワークシート・喋り出し集）。概念IDは全11回を概念アトラス辞書と照合済み（materials/concept-mapping.md、48件）。SRC_002 の節対応も原典照合済み。残件は SRC_249・SRC_004 の内容レベルの一致と、要約と原典本文の逐語レベルの一致確認。
 
 入口単発（Season 1 と並行で差し込み可）:
 Your Jaw Is Clenched Right Now — 身体への入口、検索需要のある悩みの言葉で入る。
